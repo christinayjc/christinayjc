@@ -1,4 +1,6 @@
-## Hi there 👋
+## christina cho 🌱
+
+📍 Los Angeles, CA
 
 <!--
 **christinayjc/christinayjc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
